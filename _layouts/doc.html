@@ -1,0 +1,45 @@
+---
+layout: default
+---
+<main class="docs-shell">
+  <aside class="sidebar gitbook-sidebar">
+    {% for section in site.data.navigation.sections %}
+    <section class="nav-group">
+      <h2>{{ section.title }}</h2>
+      <ul>
+        {% for item in section.items %}
+        <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="active"{% endif %}>{{ item.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+
+    <div class="sidebar-badge">
+      <span class="sidebar-badge-icon">◫</span>
+      <span>由 GitBook 提供支持</span>
+    </div>
+  </aside>
+
+  <article class="doc-panel">
+    {% if page.meta %}
+    <div class="meta">
+      {% for tag in page.meta %}
+      <span class="pill">{{ tag }}</span>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    {{ content }}
+  </article>
+
+  <aside class="page-toc">
+    {% if page.toc %}
+    <h2>本页目录</h2>
+    <ul>
+      {% for item in page.toc %}
+      <li><a href="#{{ item.id }}">{{ item.label }}</a></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </aside>
+</main>

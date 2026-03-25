@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+    {% if page.description %}
+    <meta name="description" content="{{ page.description }}">
+    {% endif %}
+    <link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+    <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand brand-link" href="{{ '/' | relative_url }}">
+          <span class="brand-mark">T</span>
+          <span class="brand-name">{{ page.brand | default: site.title }}</span>
+        </a>
+        <div class="search-shell" aria-hidden="true">
+          <span class="search-icon">⌕</span>
+          <span class="search-placeholder">搜索...</span>
+          <span class="search-shortcut">⌘ K</span>
+        </div>
+        {% if page.top_link %}
+        <a class="topbar-link" href="{{ page.top_link.url | relative_url }}">{{ page.top_link.label }}</a>
+        {% endif %}
+      </div>
+    </header>
+
+    {{ content }}
+
+    {% if page.footer_note %}
+    <footer class="footer">
+      <div class="shell">{{ page.footer_note }}</div>
+    </footer>
+    {% endif %}
+  </body>
+</html>

@@ -1,0 +1,28 @@
+sections:
+  - title: 新手流程指引
+    items:
+      - label: 流程指引
+        url: /
+  - title: 绑定钱包常见问题
+    items:
+      - label: 绑定钱包常见问题
+        url: /faq/wallet-binding/
+  - title: 子账户开通以及 API 绑定常见问题
+    items:
+      - label: 币安电脑端
+        url: /account-api-binding/binance-desktop/
+      - label: 币安手机端
+        url: /account-api-binding/binance-mobile/
+      - label: 欧易电脑端
+        url: /account-api-binding/okx-web/
+      - label: 欧易手机端
+        url: /account-api-binding/okx-mobile/
+  - title: 算力相关问题
+    items:
+      - label: 算力相关问题
+        url: /faq/compute-power/
+  - title: 跟单策略问题
+    items:
+      - label: 跟单策略问题
+        url: /faq/copy-trading/
+

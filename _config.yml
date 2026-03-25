@@ -1,0 +1,7 @@
+title: TradeGrabber Docs
+description: TradeGrabber GitHub Pages documentation site
+markdown: kramdown
+permalink: pretty
+kramdown:
+  input: GFM
+

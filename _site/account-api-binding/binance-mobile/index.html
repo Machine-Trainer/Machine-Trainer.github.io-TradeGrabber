@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>币安手机端 | TradeGrabber Docs</title>
+    
+    <meta name="description" content="TradeGrabber 账户开通与 API 绑定常见问题：币安手机端。">
+    
+    <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/css/site.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand brand-link" href="/">
+          <span class="brand-mark">T</span>
+          <span class="brand-name">TradeGrabber Docs</span>
+        </a>
+        <div class="search-shell" aria-hidden="true">
+          <span class="search-icon">⌕</span>
+          <span class="search-placeholder">搜索...</span>
+          <span class="search-shortcut">⌘ K</span>
+        </div>
+        
+        <a class="topbar-link" href="/">返回首页</a>
+        
+      </div>
+    </header>
+
+    <main class="docs-shell">
+  <aside class="sidebar gitbook-sidebar">
+    
+    <section class="nav-group">
+      <h2>新手流程指引</h2>
+      <ul>
+        
+        <li><a href="/">流程指引</a></li>
+        
+      </ul>
+    </section>
+    
+    <section class="nav-group">
+      <h2>绑定钱包常见问题</h2>
+      <ul>
+        
+        <li><a href="/faq/wallet-binding/">绑定钱包常见问题</a></li>
+        
+      </ul>
+    </section>
+    
+    <section class="nav-group">
+      <h2>子账户开通以及 API 绑定常见问题</h2>
+      <ul>
+        
+        <li><a href="/account-api-binding/binance-desktop/">币安电脑端</a></li>
+        
+        <li><a href="/account-api-binding/binance-mobile/" class="active">币安手机端</a></li>
+        
+        <li><a href="/account-api-binding/okx-web/">欧易电脑端</a></li>
+        
+        <li><a href="/account-api-binding/okx-mobile/">欧易手机端</a></li>
+        
+      </ul>
+    </section>
+    
+    <section class="nav-group">
+      <h2>算力相关问题</h2>
+      <ul>
+        
+        <li><a href="/faq/compute-power/">算力相关问题</a></li>
+        
+      </ul>
+    </section>
+    
+    <section class="nav-group">
+      <h2>跟单策略问题</h2>
+      <ul>
+        
+        <li><a href="/faq/copy-trading/">跟单策略问题</a></li>
+        
+      </ul>
+    </section>
+    
+
+    <div class="sidebar-badge">
+      <span class="sidebar-badge-icon">◫</span>
+      <span>由 GitBook 提供支持</span>
+    </div>
+  </aside>
+
+  <article class="doc-panel">
+    
+    <div class="meta">
+      
+      <span class="pill">教程</span>
+      
+      <span class="pill">币安</span>
+      
+      <span class="pill">手机端</span>
+      
+    </div>
+    
+
+    <h1 id="币安手机端">币安手机端</h1>
+
+<p>本页已根据你现有的帮助中心内容迁移整理，覆盖 Binance App 端的子账户开通与 API 绑定流程。</p>
+
+<div class="callout">
+  如果从未开通过币安子账户，需要先在网页端激活子账户功能，否则 App 内不会显示子账户入口。
+</div>
+
+<h2 id="what-is-subaccount">什么是子账户？</h2>
+
+<p>用户可以在主账户下开通多个子账户，用于策略分离、资金隔离和风险管理。绑定完成后，不建议随意挪动子账户内资产。</p>
+
+<h2 id="prerequisites">前置条件</h2>
+
+<ul>
+  <li>完成身份认证。</li>
+  <li>启用双重身份验证（2FA）。</li>
+</ul>
+
+<h2 id="create-subaccount">开通子账户</h2>
+
+<ol>
+  <li>登录币安 App，在左上角进入【更多设置】。</li>
+  <li>点击头像，进入账户信息页。</li>
+  <li>点击【子账户】。若从未开通过子账户，需要先在网页端激活。</li>
+  <li>点击【创建子账户】。</li>
+  <li>填写表单，只能使用未绑定过币安主账户或子账户的邮箱地址。</li>
+  <li>完成验证后，子账户会显示在列表中。</li>
+</ol>
+
+<h2 id="bind-api">绑定子账户 API</h2>
+
+<ol>
+  <li>左上角进入【帐号管理】，再进入【API 管理】。</li>
+  <li>点击【创建 API】。</li>
+  <li>选择【系统生成】。</li>
+  <li>点击【邮箱】，选择刚创建的子账户邮箱，API 标签可自定义填写。</li>
+  <li>再次通过验证。</li>
+  <li>先复制保存【API 密钥】和【密钥】。</li>
+  <li>下滑页面，选择【只访问受信任的 IP】，填入我们提供的白名单 IP。</li>
+  <li>在 API 权限处勾选【允许现货及杠杆交易】。</li>
+  <li>点击【保存】。</li>
+</ol>
+
+<div class="callout">
+  币安侧通常是先生成密钥，再补充白名单和交易权限。白名单 IP 按你们提供的地址填写。
+</div>
+
+  </article>
+
+  <aside class="page-toc">
+    
+    <h2>本页目录</h2>
+    <ul>
+      
+      <li><a href="#what-is-subaccount">什么是子账户？</a></li>
+      
+      <li><a href="#prerequisites">前置条件</a></li>
+      
+      <li><a href="#create-subaccount">开通子账户</a></li>
+      
+      <li><a href="#bind-api">绑定子账户 API</a></li>
+      
+    </ul>
+    
+  </aside>
+</main>
+
+
+    
+  </body>
+</html>
